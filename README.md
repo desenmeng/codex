@@ -75,6 +75,7 @@ See the [Execpolicy quickstart](./docs/execpolicy.md) to set up rules that gover
 
 ### Docs & FAQ
 
+- [**Technical Wiki**](./docs/technical-wiki.md) – Architecture overview and deep dive into context management
 - [**Getting started**](./docs/getting-started.md)
   - [CLI usage](./docs/getting-started.md#cli-usage)
   - [Slash Commands](./docs/slash_commands.md)
