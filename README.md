@@ -89,6 +89,7 @@ See the [Execpolicy quickstart](./docs/execpolicy.md) to set up rules that gover
 - [**Authentication**](./docs/authentication.md)
   - [Auth methods](./docs/authentication.md#forcing-a-specific-auth-method-advanced)
   - [Login on a "Headless" machine](./docs/authentication.md#connecting-on-a-headless-machine)
+- [**Technical wiki (architecture + context management)**](./docs/technical-wiki.md)
 - **Automating Codex**
   - [GitHub Action](https://github.com/openai/codex-action)
   - [TypeScript SDK](./sdk/typescript/README.md)
